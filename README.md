@@ -1,73 +1,29 @@
-# React + TypeScript + Vite
+# AlgoCheck.io 🚀 
+Платформа для автоматической проверки кода с искусственным интеллектом
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### 📋 Краткое описание
+AlgoCheck AI — это образовательная платформа, которая помогает преподавателям создавать лабораторные работы по программированию, а студентам — выполнять их с мгновенной проверкой кода с помощью ИИ.
 
-Currently, two official plugins are available:
+### 🎯 Основные возможности
+👨‍🏫 Для преподавателей
+📝 Создание лабораторных работ с заданиями и тестами
+🤖 Настройка критериев проверки для ИИ
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 👨‍🎓 Для студентов
+⚡ Мгновенная проверка решений ИИ
+📚 Доступ к лабораторным работам
 
-## React Compiler
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## Технологический стек
+Frontend: React + TypeScript + Styled Components + Bootstrap
+Backend: FASTAPI, SqlAlchemy 
+AI/ML: Openai
+База данных: PostgresSQL
 
-## Expanding the ESLint configuration
+<p align="center">
+  <img src="./public/Logo.svg" alt="Логотип" width="50%">
+</p>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+<p align="center">
+  <img src="./public/public_rep.png" alt="Логотип" width="100%">
+</p>
